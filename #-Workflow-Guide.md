@@ -3,27 +3,27 @@
 Esta página recoge todas las convenciones y pasos de nuestro flujo de trabajo colaborativo en GitHub: nombrado de ramas, commits, gestión de **Issues** y **Kanban**, Pull Requests, y el flujo completo desde la idea hasta el merge.
 
 ---
+📑 Índice
+
 
 ## 📑 Índice
 
-1. [Introducción](#introducción)  
-2. [Nomenclatura de ramas](#nomenclatura-de-ramas)  
-3. [Convenciones de commits](#convenciones-de-commits)  
-4. [Gestión de Issues y Kanban](#gestión-de-issues-y-kanban)  
-5. [Pull Requests](#pull-requests)  
-6. [Flujo de trabajo completo](#flujo-de-trabajo-completo)  
-7. [Checklist paso a paso](#checklist-paso-a-paso)  
-8. [Referencias y propuestas de cambio](#referencias-y-propuestas-de-cambio)  
+1. [📖Introducción](#introducción)  
+2. [🌿Nomenclatura de ramas](#nomenclatura-de-ramas)  
+3. [✍️Convenciones de commits](#convenciones-de-commits)  
+4. [🎯Gestión de Issues y Kanban](#gestión-de-issues-y-kanban)  
+5. [🔀Pull Requests](#pull-requests)  
+6. [🚀Flujo de trabajo completo](#flujo-de-trabajo-completo)  
+7. [✅ Checklist paso a paso](#checklist-paso-a-paso)  
 
 ---
-
-## Introducción
+## 📖 Introducción
 
 En este documento encontrarás nuestro **Git Flow simplificado** (sin `git flow start`/`finish`) y las pautas para que el equipo trabaje de forma ordenada y coherente.
 
----
+--- 
 
-## Nomenclatura de ramas
+## 🌿 Nomenclatura de ramas
 
 **Formato general**  
 ```
@@ -56,7 +56,7 @@ chore/update-dependencies
 
 ---
 
-## Convenciones de commits
+## ✍️ Convenciones de commits
 
 **Formato general**  
 ```
@@ -83,7 +83,7 @@ feat: add registration endpoint
 
 ---
 
-## Gestión de Issues y Kanban
+## 🎯 Gestión de Issues y Kanban
 
 1. **Crear un Issue** en la pestaña **Issues** con:
    - **Título**: Ejemplos: `[Feature] Short description` o `[Bug] Short description`
@@ -96,7 +96,7 @@ feat: add registration endpoint
 
 ---
 
-## Pull Requests
+## 🔀 Pull Requests
 
 - Crear PR **desde** la rama de trabajo **hacia** `dev`.  
 - **Título** del PR:
@@ -110,7 +110,7 @@ feat: add registration endpoint
 
 ---
 
-## Flujo de trabajo completo
+## 🚀 Flujo de trabajo completo
 
 1. **Crear Issue**  
 2. **Mover Issue** a “backlog” en Kanban  
@@ -137,7 +137,7 @@ feat: add registration endpoint
 
 ---
 
-## Checklist paso a paso
+## ✅ Checklist paso a paso
 
 - [ ] Issue creado y documentado  
 - [ ] Issue añadido al Kanban  
