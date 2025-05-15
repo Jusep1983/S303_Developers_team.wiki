@@ -1,4 +1,4 @@
-# Guía Maestro del Flujo de Trabajo
+# 🛠️ Guía Maestro del Flujo de Trabajo
 
 Esta página recoge todas las convenciones y pasos de nuestro flujo de trabajo colaborativo en GitHub: nombrado de ramas, commits, gestión de **Issues** y **Kanban**, Pull Requests, y el flujo completo desde la idea hasta el merge.
 
