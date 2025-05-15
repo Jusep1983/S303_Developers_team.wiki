@@ -8,12 +8,12 @@ Esta página recoge todas las convenciones y pasos de nuestro flujo de trabajo c
 
 ## 📑 Índice
 
-1. [📖Introducción](#introducción)  
-2. [🌿Nomenclatura de ramas](#nomenclatura-de-ramas)  
-3. [✍️Convenciones de commits](#convenciones-de-commits)  
-4. [🎯Gestión de Issues y Kanban](#gestión-de-issues-y-kanban)  
-5. [🔀Pull Requests](#pull-requests)  
-6. [🚀Flujo de trabajo completo](#flujo-de-trabajo-completo)  
+1. [📖 Introducción](#introducción)  
+2. [🌿 Nomenclatura de ramas](#nomenclatura-de-ramas)  
+3. [✍️ Convenciones de commits](#convenciones-de-commits)  
+4. [🎯 Gestión de Issues y Kanban](#gestión-de-issues-y-kanban)  
+5. [🔀 Pull Requests](#pull-requests)  
+6. [🚀 Flujo de trabajo completo](#flujo-de-trabajo-completo)  
 7. [✅ Checklist paso a paso](#checklist-paso-a-paso)  
 
 ---
