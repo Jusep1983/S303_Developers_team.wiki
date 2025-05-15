@@ -149,9 +149,4 @@ feat: add registration endpoint
 - [ ] Merge tras aprobación  
 - [ ] Issue cerrado y rama borrada  
 
----
-
-## Referencias y propuestas de cambio
-
-Si quieres proponer mejoras a esta guía, abre una **Issue** o **Pull Request** en la **Wiki** de este repositorio.
 
