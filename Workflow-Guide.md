@@ -2,19 +2,6 @@
 
 Esta página recoge todas las convenciones y pasos de nuestro flujo de trabajo colaborativo en GitHub: nombrado de ramas, commits, gestión de **Issues** y **Kanban**, Pull Requests, y el flujo completo desde la idea hasta el merge.
 
----
-
-## 📑 Índice
-
-1. [📖 Introducción](#introduccion)  
-2. [🌿 Nomenclatura de ramas](#nomenclatura-de-ramas)  
-3. [✍️ Convenciones de commits](#convenciones-de-commits)  
-4. [🎯 Gestión de Issues y Kanban](#gestión-de-issues-y-kanban)  
-5. [🔀 Pull Requests](#pull-requests)  
-6. [🚀 Flujo de trabajo completo](#flujo-de-trabajo-completo)  
-7. [✅ Checklist paso a paso](#checklist-paso-a-paso)  
-8. [🎨 Emoji Guide para Commits y Pull Requests](#emoji-guide-para-commits-y-pull-requests)
----
 ## 📖 Introducción
 
 En este documento encontrarás nuestro **Git Flow simplificado** (sin `git flow start`/`finish`) y las pautas para que el equipo trabaje de forma ordenada y coherente.
