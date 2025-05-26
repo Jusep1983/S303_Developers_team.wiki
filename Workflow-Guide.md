@@ -6,7 +6,7 @@ Esta página recoge todas las convenciones y pasos de nuestro flujo de trabajo c
 
 ## 📑 Índice
 
-1. [📖 Introducción](#introducción)  
+1. [📖 Introducción](#introduccion)  
 2. [🌿 Nomenclatura de ramas](#nomenclatura-de-ramas)  
 3. [✍️ Convenciones de commits](#convenciones-de-commits)  
 4. [🎯 Gestión de Issues y Kanban](#gestión-de-issues-y-kanban)  
