@@ -13,7 +13,7 @@ Esta página recoge todas las convenciones y pasos de nuestro flujo de trabajo c
 5. [🔀 Pull Requests](#pull-requests)  
 6. [🚀 Flujo de trabajo completo](#flujo-de-trabajo-completo)  
 7. [✅ Checklist paso a paso](#checklist-paso-a-paso)  
-8. [🎨 Emoji Guide para Commits y Pull Requests]
+8. [🎨 Emoji Guide para Commits y Pull Requests](#emoji-guide-para-commits-y-pull-requests)
 ---
 ## 📖 Introducción
 
@@ -164,7 +164,7 @@ Para mantener un historial claro, expresivo y con buen rollo 😎, puedes usar e
 | chore    | 🔧 `:wrench:`                     | Tareas varias o mantenimiento                           |
 | perf     | ⚡ `:zap:`                        | Mejoras de rendimiento                                  |
 
-### 🧠 Comentarios y PRs expresivos
+🧠 Comentarios y PRs expresivos
 
 | Emoji              | Código                 | Uso sugerido                                             |
 |--------------------|------------------------|----------------------------------------------------------|
@@ -179,7 +179,7 @@ Para mantener un historial claro, expresivo y con buen rollo 😎, puedes usar e
 | 🙏                | `:pray:`               | Gracias / petición con humildad                         |
 | 🧹                | `:broom:`              | Limpieza de código, dependencias, etc.                  |
 
-### ✅ Cómo usar
+ ✅ Cómo usar
 
 - Escribe el código del emoji entre `:` y GitHub lo transformará automáticamente.
   - Ejemplo: `:rocket:` → 🚀
